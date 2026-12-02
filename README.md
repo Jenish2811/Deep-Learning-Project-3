@@ -95,7 +95,6 @@ The transfer-learning workflow:
 - SciPy
 
 ## 📸 Preview
-![Image](Image.png)
 ![Photo](Photo.png)
 ![Img](Img.png)
 
